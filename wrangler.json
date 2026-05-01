@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "esm-ts",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "5c367e42-3bd9-4d08-b4cb-f7f5dbfd76af",
+			"database_name": "variable-speed-limits-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
